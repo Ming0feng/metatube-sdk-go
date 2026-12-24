@@ -37,7 +37,6 @@ require (
 	github.com/sashabaranov/go-openai v1.43.0
 	github.com/stretchr/testify v1.12.1
 	github.com/xjasonlyu/deeplx-translator v0.1.0
-	github.com/xjasonlyu/openai-translator v0.2.2
 	github.com/zijiren233/google-translator v1.0.1
 	go.eigsys.de/gin-cachecontrol/v2 v2.6.0
 	go.uber.org/atomic v1.12.0
