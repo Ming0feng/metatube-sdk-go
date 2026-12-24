@@ -11,6 +11,7 @@ func TestFC2PPVDB_GetMovieInfoByID(t *testing.T) {
 		"2812904",
 		"4669533",
 		"4745474",
-		"4137487",
+		"2851534",
+		"3518061",
 	})
 }

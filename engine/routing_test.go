@@ -63,7 +63,7 @@ func TestAllowedProviderNames(t *testing.T) {
 
 	t.Run("fc2", func(t *testing.T) {
 		allowed := allowedProviderNames("FC2-123456")
-		mustHave := []string{"JavDB", "FC2", "FC2PPVDB"}
+		mustHave := []string{"JavDB", "FC2", "FC2PPVDB", "FD2PPV"}
 		mustNotHave := []string{"FANZA", "HEYZO"}
 		for _, name := range mustHave {
 			if _, ok := allowed[name]; !ok {

@@ -85,7 +85,7 @@ var (
 		"Gcolle", "MYWIFE", "AVSOX",
 	}
 	fc2Providers = []string{
-		"FC2", "fc2hub", "FC2PPVDB",
+		"FC2", "fc2hub", "FC2PPVDB", "FD2PPV",
 	}
 	chineseProviders = []string{
 		"IQQTV", "AiRav",

@@ -18,6 +18,7 @@ import (
 	_ "github.com/metatube-community/metatube-sdk-go/provider/fc2"
 	_ "github.com/metatube-community/metatube-sdk-go/provider/fc2hub"
 	_ "github.com/metatube-community/metatube-sdk-go/provider/fc2ppvdb"
+	_ "github.com/metatube-community/metatube-sdk-go/provider/fd2ppv"
 	_ "github.com/metatube-community/metatube-sdk-go/provider/freejavbt"
 	_ "github.com/metatube-community/metatube-sdk-go/provider/gcolle"
 	_ "github.com/metatube-community/metatube-sdk-go/provider/getchu"
